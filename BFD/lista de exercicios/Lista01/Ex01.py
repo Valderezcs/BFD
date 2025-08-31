@@ -1,0 +1,5 @@
+print("olá mundo")
+print("ola","mundo")
+print(5)
+print('remédio:',True,'$',10)
+print('==== Remedios ====','\nnome:','ass','\npreço:',0.2,'\nestoque positivo:',True)
